@@ -1,0 +1,23 @@
+# Build artifacts
+*.o
+*.out
+
+# Compiled binaries
+networking/client
+networking/server
+
+# Runtime files
+shell/.shell_log
+networking/*_log.txt
+networking/lossy.txt
+networking/original.txt
+
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+.DS_Store
